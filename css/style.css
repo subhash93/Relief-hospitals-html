@@ -655,10 +655,6 @@ nav input {
   display: none;
 }
 
-/* .banner {
-  position: relative;
-} */
-
 .home-banner {
   background-position: center !important;
   background-size: cover !important;
@@ -3221,7 +3217,7 @@ input[type=file]::file-selector-button:hover {
 margin: 15px 0;
 }
 .privacy-policy h4 {
-  color: var(--black);
+  color: var(--or);
   margin:30px 0 0 0;
 }
 
